@@ -7,7 +7,7 @@ import { UserType } from './constants/type'
 
 export default function UserPage({ results }: { results: UserType[] }) {
 
-    const [num, setNum] = useState(3)
+    const [num, setNum] = useState(5)
     const [users, setUsers] = useState(results)
 
     const fetchUser = async () => {
